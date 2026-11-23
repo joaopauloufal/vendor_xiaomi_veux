@@ -1061,6 +1061,7 @@ PRODUCT_PACKAGES += \
     QtiTelephonyService \
     dpmserviceapp \
     ims \
+    camerax-vendor-extensions \
     qcrilmsgtunnel \
     com.android.hotwordenrollment.common.util \
     com.qti.dpmframework \
